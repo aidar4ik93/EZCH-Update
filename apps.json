@@ -179,15 +179,15 @@
     {
       "name": "NUM",
       "packageName": "ru.yourok.num",
-      "versionCode": 151,
-      "versionName": "1.0.151",
+      "versionCode": 154,
+      "versionName": "1.0.154",
       "signerSha256": "870dd0e9f539439e052644d5d94fa014905410a2f0e298112775e4252292b190",
-      "apkUrl": "https://drive.usercontent.google.com/download?id=1HDw-mYsOYj5nsbd4ZOBCy2jLAyXPkE78&export=download&confirm=t",
-      "apkPath": "/NUM 1.0.151.apk",
-      "sha256": "3aa9cc6c8c0a5c1cfb5d0f9414c8724e8e2976e28cbccdfdef853130b1657eb3",
-      "sizeBytes": 12509633,
-      "iconUrl": "https://raw.githubusercontent.com/aidar4ik93/EZCH-Update/main/catalog-icons/3aa9cc6c8c0a5c1cfb5d0f9414c8724e8e2976e28cbccdfdef853130b1657eb3.png",
-      "iconSha256": "0185a12cf26a931a303cc5d489fb6d4dd92a581efd1d231eb40137d0a2170a61"
+      "apkUrl": "https://drive.usercontent.google.com/download?id=1XAe6QcLWEdhobmRpHxMUYkT8dg7ge8JW&export=download&confirm=t",
+      "apkPath": "/NUM 1.0.154.apk",
+      "sha256": "e83f40c9ce0db9f58b370994b26e749b7d409b36ccda7b8ca45e8ebcf076ee37",
+      "sizeBytes": 17780870,
+      "iconUrl": "https://raw.githubusercontent.com/aidar4ik93/EZCH-Update/main/catalog-icons/e83f40c9ce0db9f58b370994b26e749b7d409b36ccda7b8ca45e8ebcf076ee37.png",
+      "iconSha256": "2bf520a4a99040879f14cb33a42c0ec280e74fe51c9ac902d0c70425e4a74993"
     },
     {
       "name": "PORTAL Connect",
@@ -201,19 +201,6 @@
       "sizeBytes": 13035083,
       "iconUrl": "https://raw.githubusercontent.com/aidar4ik93/EZCH-Update/main/catalog-icons/b965fa396634174d1a2829828e9948f629e4136aab46bd2757fb54f2bc371098.png",
       "iconSha256": "f4257a706308d4104787dfb6c62ceb9011f83a4bcf2ba4c5bdb2f9dc1da21d26"
-    },
-    {
-      "name": "PRISMA",
-      "packageName": "top.rootu.prisma",
-      "versionCode": 109,
-      "versionName": "1.4.1",
-      "signerSha256": "86d0f988d9f548ba8ed6c9e14d69dacb2d824402e104187e8d026453d2fb670d",
-      "apkUrl": "https://drive.usercontent.google.com/download?id=1g2yFJHvKRa_9R1EgJEX1I6Xoy5tVC_p-&export=download&confirm=t",
-      "apkPath": "/PRISMA 1.4.1.apk",
-      "sha256": "4a3578aeb02bdc2dc94a2237612cec160d2e2267fc833b1f9593df6ae0c20f0b",
-      "sizeBytes": 52327999,
-      "iconUrl": "https://raw.githubusercontent.com/aidar4ik93/EZCH-Update/main/catalog-icons/4a3578aeb02bdc2dc94a2237612cec160d2e2267fc833b1f9593df6ae0c20f0b.png",
-      "iconSha256": "3627ddd9dfedd0cf81595118b1cc7a993f422eaea2bae5f1fc8419e73823278f"
     },
     {
       "name": "Reelo",
@@ -257,15 +244,15 @@
     {
       "name": "Seena",
       "packageName": "com.seena.app",
-      "versionCode": 1906,
-      "versionName": "1.9.6",
+      "versionCode": 1910,
+      "versionName": "1.9.10",
       "signerSha256": "731e85d4ed0224a0aea4d58058b5d73f82cb4d4e2dcf8dc9ab54b0c5ef20c59d",
-      "apkUrl": "https://drive.usercontent.google.com/download?id=1tIj0TYvh5BUuOSUvVmw5nnYikrF936d8&export=download&confirm=t",
-      "apkPath": "/Seena 1.9.6.apk",
-      "sha256": "38cb9436e2f1f2476a1c36cc0dd7b4557ae9cfbe45d7a4beaa619ab7dcc87f4d",
-      "sizeBytes": 31212267,
-      "iconUrl": "https://raw.githubusercontent.com/aidar4ik93/EZCH-Update/main/catalog-icons/38cb9436e2f1f2476a1c36cc0dd7b4557ae9cfbe45d7a4beaa619ab7dcc87f4d.png",
-      "iconSha256": "114faef8059f0969d744140c02f2fe3135b7a946722dd73db85b6ea64a2bdaca"
+      "apkUrl": "https://drive.usercontent.google.com/download?id=12jHYH-BZSxumDAq7Rv4wMfgBEMF7_OuI&export=download&confirm=t",
+      "apkPath": "/Seena 1.9.10.apk",
+      "sha256": "8f5e2fe1deb633742bcaf956134db72e1c4edd38fcc3cafd8ad76e9ef86ce48f",
+      "sizeBytes": 31073846,
+      "iconUrl": "https://raw.githubusercontent.com/aidar4ik93/EZCH-Update/main/catalog-icons/8f5e2fe1deb633742bcaf956134db72e1c4edd38fcc3cafd8ad76e9ef86ce48f.png",
+      "iconSha256": "f50ebf8e84807c1899d2d268980c63c6a5f78d2b34b0acf0ef4d85eb8399a1cd"
     },
     {
       "name": "SerialTrend",
@@ -309,15 +296,15 @@
     {
       "name": "TorrServe MatriX",
       "packageName": "ru.yourok.torrserve",
-      "versionCode": 144,
-      "versionName": "MatriX.144.Client",
+      "versionCode": 145,
+      "versionName": "MatriX.145.Client",
       "signerSha256": "6cbc24b62d7c7cbcdfa534a863b3612e8abde28af6ab41a566a3a9b879293f4e",
-      "apkUrl": "https://drive.usercontent.google.com/download?id=1XuCX4-C8mfj3jSoLXKWqUyAxIRZFZ7pS&export=download&confirm=t",
-      "apkPath": "/TorrServe MatriX MatriX.144.Client.apk",
-      "sha256": "6f2f2bb1a3b08022a7d6e3b8ed61438b8a4037c1a5fa2bf6d4b8d8d720b5b508",
-      "sizeBytes": 11979708,
-      "iconUrl": "https://raw.githubusercontent.com/aidar4ik93/EZCH-Update/main/catalog-icons/6f2f2bb1a3b08022a7d6e3b8ed61438b8a4037c1a5fa2bf6d4b8d8d720b5b508.png",
-      "iconSha256": "e48b9724503b8ca0913888f0338a5f529b80792d91b60dbfef90448dc6527811"
+      "apkUrl": "https://drive.usercontent.google.com/download?id=1jqk07dxCGhgW4SgpLvN0LX74UJNUspVr&export=download&confirm=t",
+      "apkPath": "/TorrServe MatriX MatriX.145.Client.apk",
+      "sha256": "776d8da843b062251604cb8d5a49f33c869f443f91884e42af8bcc04e7cc29a5",
+      "sizeBytes": 11984650,
+      "iconUrl": "https://raw.githubusercontent.com/aidar4ik93/EZCH-Update/main/catalog-icons/776d8da843b062251604cb8d5a49f33c869f443f91884e42af8bcc04e7cc29a5.png",
+      "iconSha256": "e9204b6bb0a7159ec67c3c1cf36a0357c5b18a40cad089d4e448d7c1ca98cc62"
     },
     {
       "name": "VK Видео",
@@ -348,15 +335,15 @@
     {
       "name": "Zona",
       "packageName": "mobi.zona",
-      "versionCode": 1077,
-      "versionName": "3.0.77",
+      "versionCode": 1079,
+      "versionName": "3.0.79",
       "signerSha256": "e85c1eb707f4c7987e51886a8b8eee159c4256aabfcca179626cd04aac4aa989",
-      "apkUrl": "https://drive.usercontent.google.com/download?id=1hyv1EI5UykU2RshNaiiJiLv802s0x6Z6&export=download&confirm=t",
-      "apkPath": "/Zona 3.0.77.apk",
-      "sha256": "c82123b4c98bb59e477e74c56cb855d8dace3a7d20edf7ff52c14c3e37e500be",
-      "sizeBytes": 28873806,
-      "iconUrl": "https://raw.githubusercontent.com/aidar4ik93/EZCH-Update/main/catalog-icons/c82123b4c98bb59e477e74c56cb855d8dace3a7d20edf7ff52c14c3e37e500be.png",
-      "iconSha256": "2a13b55e3c6a5863b47244b7405844e6c40b08c5a9ed12f5b23ee2a9f22a0129"
+      "apkUrl": "https://drive.usercontent.google.com/download?id=101b4a2_IVTHV5v-4xVKdkdC3Cwar6MkT&export=download&confirm=t",
+      "apkPath": "/Zona 3.0.79.apk",
+      "sha256": "3b44cc8de690cd4d6df4e3ede2d342b181db4d38cefda3721bdd27b5182b81ca",
+      "sizeBytes": 30232502,
+      "iconUrl": "https://raw.githubusercontent.com/aidar4ik93/EZCH-Update/main/catalog-icons/3b44cc8de690cd4d6df4e3ede2d342b181db4d38cefda3721bdd27b5182b81ca.png",
+      "iconSha256": "da263a14ac6fb7adbed5b3d70c8a34881972190aaa69d83618037fcc112f26d7"
     },
     {
       "name": "Лайт - Цифровое ТВ",
@@ -387,14 +374,14 @@
     {
       "name": "МОЁ ТВ",
       "packageName": "com.github.dimzon.owntv",
-      "versionCode": 109,
-      "versionName": "1.8",
+      "versionCode": 166,
+      "versionName": "1.18",
       "signerSha256": "2961a2a3a5495f75e599330a43c5e8824554771482b76feaa7e9d46cc83afcec",
-      "apkUrl": "https://drive.usercontent.google.com/download?id=1IfZlCHRMb7da5-iettYmOf2kQW-u9gJT&export=download&confirm=t",
-      "apkPath": "/МОЁ ТВ v1.8.apk",
-      "sha256": "88a23653223c97a19ef1d8acc88199b6999d53b24346c509056281b15685a834",
-      "sizeBytes": 7741827,
-      "iconUrl": "https://raw.githubusercontent.com/aidar4ik93/EZCH-Update/main/catalog-icons/88a23653223c97a19ef1d8acc88199b6999d53b24346c509056281b15685a834.png",
+      "apkUrl": "https://drive.usercontent.google.com/download?id=1CXfzmcmY4bWhmEnQWCtZwqc1Lh96SN8G&export=download&confirm=t",
+      "apkPath": "/МОЁ ТВ 1.18.apk",
+      "sha256": "bc88c65dfae5786fe30b89d13e4cced5ec8565b595dbeda30505c2b28bd8df2e",
+      "sizeBytes": 7795995,
+      "iconUrl": "https://raw.githubusercontent.com/aidar4ik93/EZCH-Update/main/catalog-icons/bc88c65dfae5786fe30b89d13e4cced5ec8565b595dbeda30505c2b28bd8df2e.png",
       "iconSha256": "0ee1786cdca3d90dac3c0953c2fbf9bd7c3b51f61844523eb0bea8e701c77442"
     },
     {

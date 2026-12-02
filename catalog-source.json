@@ -1,8 +1,20 @@
 {
   "format": 1,
   "folderId": "1lC9hjcz7phWG-fQADjO54aH9Wg2RPrrB",
-  "fingerprint": "58bdbc82ce19057242584296ed63b855bcf7ff7b2b43a3f325eb3484f1f5c111",
+  "fingerprint": "d26599cbafbe4d18c6805de0fe9a8b8a01605d0a36937c5049db134861668afe",
   "files": [
+    [
+      "101b4a2_IVTHV5v-4xVKdkdC3Cwar6MkT",
+      "Zona 3.0.79.apk",
+      30232502,
+      1796234722283
+    ],
+    [
+      "12jHYH-BZSxumDAq7Rv4wMfgBEMF7_OuI",
+      "Seena 1.9.10.apk",
+      31073846,
+      1796234722039
+    ],
     [
       "12qH--pu9Bh8_WSRxYwBMKnWrG6tBievL",
       "Televizo 1.9.9.44-d.apk",
@@ -28,22 +40,16 @@
       1793583149992
     ],
     [
+      "1CXfzmcmY4bWhmEnQWCtZwqc1Lh96SN8G",
+      "МОЁ ТВ 1.18.apk",
+      7795995,
+      1796234722676
+    ],
+    [
       "1F7Tuv7Lgew5lySKCTr59D1w22O2my9nK",
       "Лайт - Цифровое ТВ 5.3.1.apk",
       61077464,
       1796232581912
-    ],
-    [
-      "1HDw-mYsOYj5nsbd4ZOBCy2jLAyXPkE78",
-      "NUM 1.0.151.apk",
-      12509633,
-      1794267955190
-    ],
-    [
-      "1IfZlCHRMb7da5-iettYmOf2kQW-u9gJT",
-      "МОЁ ТВ v1.8.apk",
-      7741827,
-      1795374037101
     ],
     [
       "1LQubEaIAnsxqC_AQQghhkvUIOCy6oCBb",
@@ -76,10 +82,10 @@
       1792094342688
     ],
     [
-      "1XuCX4-C8mfj3jSoLXKWqUyAxIRZFZ7pS",
-      "TorrServe MatriX MatriX.144.Client.apk",
-      11979708,
-      1794267955338
+      "1XAe6QcLWEdhobmRpHxMUYkT8dg7ge8JW",
+      "NUM 1.0.154.apk",
+      17780870,
+      1796234722557
     ],
     [
       "1Z7BnKQei6hMpGYkV41tiIK_bvVoHX4CA",
@@ -94,16 +100,10 @@
       1794262700401
     ],
     [
-      "1g2yFJHvKRa_9R1EgJEX1I6Xoy5tVC_p-",
-      "PRISMA 1.4.1.apk",
-      52327999,
-      1794267955749
-    ],
-    [
-      "1hyv1EI5UykU2RshNaiiJiLv802s0x6Z6",
-      "Zona 3.0.77.apk",
-      28873806,
-      1793583149296
+      "1jqk07dxCGhgW4SgpLvN0LX74UJNUspVr",
+      "TorrServe MatriX MatriX.145.Client.apk",
+      11984650,
+      1796234722427
     ],
     [
       "1k8jrev1RKJYAt9sEn-S9XOWkNZTImRrY",
@@ -140,12 +140,6 @@
       "Медиаплеер Виму 10.77.apk",
       57554930,
       1791488967660
-    ],
-    [
-      "1tIj0TYvh5BUuOSUvVmw5nnYikrF936d8",
-      "Seena 1.9.6.apk",
-      31212267,
-      1794267955470
     ],
     [
       "1v707tfgsI5yZvIMn3udNjj0TNZ9WzE_7",
@@ -190,6 +184,6 @@
       1794335363992
     ]
   ],
-  "catalogSha256": "cf35c88e370f36e62e880915fadfa48c0087ab98773b5e9c30c90617b55bdc32",
-  "verifiedAt": "2026-12-02T17:34:01.851889+00:00"
+  "catalogSha256": "913e0424249f0f7bee92b5ea6f854289a38d991a665c5916a4c00473c3da8c31",
+  "verifiedAt": "2026-12-02T18:08:54.762280+00:00"
 }

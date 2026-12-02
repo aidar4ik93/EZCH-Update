@@ -1,13 +1,19 @@
 {
   "format": 1,
   "folderId": "1lC9hjcz7phWG-fQADjO54aH9Wg2RPrrB",
-  "fingerprint": "a96de2670b3ffed328cf5a2fa09cc001012d2329430a32644faaa5a8e3c7693c",
+  "fingerprint": "58bdbc82ce19057242584296ed63b855bcf7ff7b2b43a3f325eb3484f1f5c111",
   "files": [
     [
       "12qH--pu9Bh8_WSRxYwBMKnWrG6tBievL",
       "Televizo 1.9.9.44-d.apk",
       31744753,
       1793583150743
+    ],
+    [
+      "14fFCYSMeLHIgpJimUd7YYzABU2PCByej",
+      "Цифровое ТВ 5.2.1.apk",
+      58283455,
+      1796232581306
     ],
     [
       "17d9GiaaBW7tIFBlMCraypee3XFvFVPUE",
@@ -20,6 +26,12 @@
       "BYLAMPA 1.13.5.apk",
       11897554,
       1793583149992
+    ],
+    [
+      "1F7Tuv7Lgew5lySKCTr59D1w22O2my9nK",
+      "Лайт - Цифровое ТВ 5.3.1.apk",
+      61077464,
+      1796232581912
     ],
     [
       "1HDw-mYsOYj5nsbd4ZOBCy2jLAyXPkE78",
@@ -106,6 +118,12 @@
       1793339410504
     ],
     [
+      "1o0QfWYcqyd8uXrZMjwL_CRsAw9TycXik",
+      "Эфир ТВ+ 5.2.0.apk",
+      58304446,
+      1796232581623
+    ],
+    [
       "1pKN4yJ14LucE-D8jdn2f4atBCE_Zgmv3",
       "VK Видео 2.116.apk",
       64002523,
@@ -172,6 +190,6 @@
       1794335363992
     ]
   ],
-  "catalogSha256": "4531bb6b2f2476f608e580b590babb3e060b9ec53abc25e90f4b283cc0edfe98",
-  "verifiedAt": "2026-12-01T21:29:19.260386+00:00"
+  "catalogSha256": "cf35c88e370f36e62e880915fadfa48c0087ab98773b5e9c30c90617b55bdc32",
+  "verifiedAt": "2026-12-02T17:34:01.851889+00:00"
 }

@@ -359,6 +359,19 @@
       "iconSha256": "2a13b55e3c6a5863b47244b7405844e6c40b08c5a9ed12f5b23ee2a9f22a0129"
     },
     {
+      "name": "Лайт - Цифровое ТВ",
+      "packageName": "limehd.ru.lite",
+      "versionCode": 638,
+      "versionName": "5.3.1",
+      "signerSha256": "1e08a903aef9c3a721510b64ec764d01d3d094eb954161b62544ea8f187b5953",
+      "apkUrl": "https://drive.usercontent.google.com/download?id=1F7Tuv7Lgew5lySKCTr59D1w22O2my9nK&export=download&confirm=t",
+      "apkPath": "/Лайт - Цифровое ТВ 5.3.1.apk",
+      "sha256": "8ecb7e459e6e95fc93eb8504b4cee9fa987db3a60b01827fe5a2b4b75c7e24f4",
+      "sizeBytes": 61077464,
+      "iconUrl": "https://raw.githubusercontent.com/aidar4ik93/EZCH-Update/main/catalog-icons/8ecb7e459e6e95fc93eb8504b4cee9fa987db3a60b01827fe5a2b4b75c7e24f4.png",
+      "iconSha256": "1fc80be1b3532f4f9e88a81e53774eb894761605e894a14e07a1687c8b610db1"
+    },
+    {
       "name": "Медиаплеер Виму",
       "packageName": "net.gtvbox.vimuhd",
       "versionCode": 1077,
@@ -383,6 +396,32 @@
       "sizeBytes": 7741827,
       "iconUrl": "https://raw.githubusercontent.com/aidar4ik93/EZCH-Update/main/catalog-icons/88a23653223c97a19ef1d8acc88199b6999d53b24346c509056281b15685a834.png",
       "iconSha256": "0ee1786cdca3d90dac3c0953c2fbf9bd7c3b51f61844523eb0bea8e701c77442"
+    },
+    {
+      "name": "Цифровое ТВ",
+      "packageName": "limehd.ru.ctv",
+      "versionCode": 634,
+      "versionName": "5.2.1",
+      "signerSha256": "2a2b1af23a6e62a9a96760778a2ab9e13f0241ea80cd267b9c938cfe1b33247a",
+      "apkUrl": "https://drive.usercontent.google.com/download?id=14fFCYSMeLHIgpJimUd7YYzABU2PCByej&export=download&confirm=t",
+      "apkPath": "/Цифровое ТВ 5.2.1.apk",
+      "sha256": "ee07c2affb55c1e2d921cfb44c923f427ce999c3145e0b1c3299619dc12829db",
+      "sizeBytes": 58283455,
+      "iconUrl": "https://raw.githubusercontent.com/aidar4ik93/EZCH-Update/main/catalog-icons/ee07c2affb55c1e2d921cfb44c923f427ce999c3145e0b1c3299619dc12829db.png",
+      "iconSha256": "1c0a2e791450cbe01e3ad02920432ad1f918ba47ce2766f68c7d1ef56e29fc2e"
+    },
+    {
+      "name": "Эфир ТВ+",
+      "packageName": "limehd.ru.ctvshka",
+      "versionCode": 392,
+      "versionName": "5.2.0",
+      "signerSha256": "2a2b1af23a6e62a9a96760778a2ab9e13f0241ea80cd267b9c938cfe1b33247a",
+      "apkUrl": "https://drive.usercontent.google.com/download?id=1o0QfWYcqyd8uXrZMjwL_CRsAw9TycXik&export=download&confirm=t",
+      "apkPath": "/Эфир ТВ+ 5.2.0.apk",
+      "sha256": "07cdd50da7233fbedfd6dbed0e95a44e61d2a290fdf775dd4e1ace129daa3c63",
+      "sizeBytes": 58304446,
+      "iconUrl": "https://raw.githubusercontent.com/aidar4ik93/EZCH-Update/main/catalog-icons/07cdd50da7233fbedfd6dbed0e95a44e61d2a290fdf775dd4e1ace129daa3c63.png",
+      "iconSha256": "0fe5addd2e57e29288cff000d16525e13c4dea0e70ca886bffe5514993d31f2c"
     }
   ]
 }

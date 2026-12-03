@@ -307,6 +307,19 @@
       "iconSha256": "e9204b6bb0a7159ec67c3c1cf36a0357c5b18a40cad089d4e448d7c1ca98cc62"
     },
     {
+      "name": "TV Optimizer Pro",
+      "packageName": "dev.tvoptimizer.pro",
+      "versionCode": 17,
+      "versionName": "1.2.0",
+      "signerSha256": "155898d0219abe4f4925e7bbf331aa0ec96aaec874d845a75fe16cff5acf4a8a",
+      "apkUrl": "https://drive.usercontent.google.com/download?id=11j8CfbTslKz2nN1e_HE2gMEs2tKvkEmO&export=download&confirm=t",
+      "apkPath": "/TVOptimizerPro-1.2.0-release.apk",
+      "sha256": "ed8e5cfa261e684cf06b0cf40f07ed2b8f66d79b8224d5dfb2715b46da20e6ce",
+      "sizeBytes": 19527241,
+      "iconUrl": "https://raw.githubusercontent.com/aidar4ik93/EZCH-Update/main/catalog-icons/ed8e5cfa261e684cf06b0cf40f07ed2b8f66d79b8224d5dfb2715b46da20e6ce.png",
+      "iconSha256": "261ec4e0598ec240ecc488913b4c57beea0962478bc2150b475c0683be5dcdb4"
+    },
+    {
       "name": "VK Видео",
       "packageName": "com.vk.tv",
       "versionCode": 67946,

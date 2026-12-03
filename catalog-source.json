@@ -1,13 +1,19 @@
 {
   "format": 1,
   "folderId": "1lC9hjcz7phWG-fQADjO54aH9Wg2RPrrB",
-  "fingerprint": "d26599cbafbe4d18c6805de0fe9a8b8a01605d0a36937c5049db134861668afe",
+  "fingerprint": "a9a96f720e9fe2313e4d9f2e685e8fc401babfe4b68e47175366708fdc039778",
   "files": [
     [
       "101b4a2_IVTHV5v-4xVKdkdC3Cwar6MkT",
       "Zona 3.0.79.apk",
       30232502,
       1796234722283
+    ],
+    [
+      "11j8CfbTslKz2nN1e_HE2gMEs2tKvkEmO",
+      "TVOptimizerPro-1.2.0-release.apk",
+      19527241,
+      1796305216585
     ],
     [
       "12jHYH-BZSxumDAq7Rv4wMfgBEMF7_OuI",
@@ -184,6 +190,6 @@
       1794335363992
     ]
   ],
-  "catalogSha256": "913e0424249f0f7bee92b5ea6f854289a38d991a665c5916a4c00473c3da8c31",
-  "verifiedAt": "2026-12-03T02:37:59.581366+00:00"
+  "catalogSha256": "cb5a8baadcec55acc0183eaf8536ad01bd4af1a85aab75961706a6d734a126cc",
+  "verifiedAt": "2026-12-03T13:54:04.619044+00:00"
 }

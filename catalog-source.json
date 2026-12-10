@@ -1,7 +1,7 @@
 {
   "format": 1,
   "folderId": "1lC9hjcz7phWG-fQADjO54aH9Wg2RPrrB",
-  "fingerprint": "c3be5f39ec3a76668d695889b4aba240ee7f4b62a948f4df4b5c49f81b0912c6",
+  "fingerprint": "580d0f8ce4d4e26145b89c2de087660732e2f4b75b7779969a33c0fe3fe87575",
   "files": [
     [
       "101b4a2_IVTHV5v-4xVKdkdC3Cwar6MkT",
@@ -59,9 +59,9 @@
     ],
     [
       "1F7Tuv7Lgew5lySKCTr59D1w22O2my9nK",
-      "Лайт - Цифровое ТВ 5.3.1.apk",
+      "Лайт Модификация - Цифровое ТВ 5.3.1.apk",
       61077464,
-      1796232581912
+      1796896791745
     ],
     [
       "1LQubEaIAnsxqC_AQQghhkvUIOCy6oCBb",
@@ -202,6 +202,6 @@
       1794335363992
     ]
   ],
-  "catalogSha256": "98821e08bc79db8150e2eb73d4386bca8aea73a804356e29fcf9eaa7f0f9b723",
-  "verifiedAt": "2026-12-10T09:59:48.532132+00:00"
+  "catalogSha256": "e87e2c3a86aca2efca3dde2d04f661927547c002fd88dd18cdca3edba70ea878",
+  "verifiedAt": "2026-12-10T10:03:00.213368+00:00"
 }

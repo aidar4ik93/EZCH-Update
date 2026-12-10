@@ -3,14 +3,14 @@
     {
       "name": "EZCH Update",
       "packageName": "com.example.ezchupdate.tvtest",
-      "versionCode": 37,
-      "versionName": "1.9.2",
+      "versionCode": 38,
+      "versionName": "1.9.3",
       "signerSha256": "ea0e9a1aad77b1fb42f32644a7386131ceed43e07464dcde22754691e70cc602",
-      "apkUrl": "https://github.com/aidar4ik93/EZCH-Update/releases/download/v1.9.2/EZCH_Update_1.9.2.apk",
-      "apkPath": "/EZCH_Update_1.9.2.apk",
-      "sha256": "9ad1a0b9168321743eef06ff9e73b1292c35628f1b3eccb5f703db008af3913d",
-      "sizeBytes": 2370933,
-      "iconUrl": "https://raw.githubusercontent.com/aidar4ik93/EZCH-Update/main/catalog-icons/9ad1a0b9168321743eef06ff9e73b1292c35628f1b3eccb5f703db008af3913d.png",
+      "apkUrl": "https://github.com/aidar4ik93/EZCH-Update/releases/download/v1.9.3/EZCH_Update_1.9.3_Apps36.apk",
+      "apkPath": "/EZCH_Update_1.9.3_Apps36.apk",
+      "sha256": "e15dbe106ff6014b2aca0867a9ff9d2e02392d0e60253a124b91f95e4594977e",
+      "sizeBytes": 2371011,
+      "iconUrl": "https://raw.githubusercontent.com/aidar4ik93/EZCH-Update/main/catalog-icons/e15dbe106ff6014b2aca0867a9ff9d2e02392d0e60253a124b91f95e4594977e.png",
       "iconSha256": "2172a162b112148a5563756e601811e214a53b128cb363e0c7656d29500c369c"
     },
     {

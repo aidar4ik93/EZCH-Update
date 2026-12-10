@@ -99,6 +99,19 @@
       "iconSha256": "878ad6397233a10c22519320331f4d57e23b9d4f9a9bb44fc2eb93a0ce74d904"
     },
     {
+      "name": "ByeByeDPI+",
+      "packageName": "io.github.fershani.byebyedpi.plus",
+      "versionCode": 100,
+      "versionName": "0.1.0",
+      "signerSha256": "b65847862be6077eb9c83544704448bf971fd67f75d340fb8ca7d53b33b43ed1",
+      "apkUrl": "https://drive.usercontent.google.com/download?id=1E41Q5YrvomsDQkqIHm7PVetk3va7JtqL&export=download&confirm=t",
+      "apkPath": "/ByeByeDPI+_base.apk",
+      "sha256": "cd88b7488aef2bf4cd1a28f170ca2503a7a89b50427226cba6a00e1b5e768ea8",
+      "sizeBytes": 6213726,
+      "iconUrl": "https://raw.githubusercontent.com/aidar4ik93/EZCH-Update/main/catalog-icons/cd88b7488aef2bf4cd1a28f170ca2503a7a89b50427226cba6a00e1b5e768ea8.png",
+      "iconSha256": "32e09ba1da3d731515bb2ba02cd61c1372b383fd5f5c5775d073109511f459e6"
+    },
+    {
       "name": "BYLAMPA",
       "packageName": "top.rootu.bylumpa",
       "versionCode": 581,
@@ -136,6 +149,19 @@
       "sizeBytes": 21108580,
       "iconUrl": "https://raw.githubusercontent.com/aidar4ik93/EZCH-Update/main/catalog-icons/03947ee90baf4b4fd8dbb15634658c6be4e2da063678543d6c1320b9cd536ce2.png",
       "iconSha256": "746d7ac6039c5a688c838e0ee41f7154ea772e673d96609320b863f704885096"
+    },
+    {
+      "name": "Just+ Player",
+      "packageName": "com.justplus.player",
+      "versionCode": 2017001,
+      "versionName": "2.17.1",
+      "signerSha256": "90af1aa1ab054bf2105e3e6e6d4166d4ff78d2d8a937c1104900ae17bd05981a",
+      "apkUrl": "https://drive.usercontent.google.com/download?id=1lUa7kgm5Z82NtmHfz9c447ZynkxhTi3G&export=download&confirm=t",
+      "apkPath": "/Just+ Player 2.17.1.apk",
+      "sha256": "8bf4bccf0582bf8d050b1c2bf77b464827396f8b8017ed706fe23d261c0e3c24",
+      "sizeBytes": 40177740,
+      "iconUrl": "https://raw.githubusercontent.com/aidar4ik93/EZCH-Update/main/catalog-icons/8bf4bccf0582bf8d050b1c2bf77b464827396f8b8017ed706fe23d261c0e3c24.png",
+      "iconSha256": "45018c0381c90a88c810c269b69283c09c6f004b1f10b31534929fe5a1e8d6bc"
     },
     {
       "name": "KinoTrend",

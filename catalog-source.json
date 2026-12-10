@@ -1,7 +1,7 @@
 {
   "format": 1,
   "folderId": "1lC9hjcz7phWG-fQADjO54aH9Wg2RPrrB",
-  "fingerprint": "a9a96f720e9fe2313e4d9f2e685e8fc401babfe4b68e47175366708fdc039778",
+  "fingerprint": "c3be5f39ec3a76668d695889b4aba240ee7f4b62a948f4df4b5c49f81b0912c6",
   "files": [
     [
       "101b4a2_IVTHV5v-4xVKdkdC3Cwar6MkT",
@@ -50,6 +50,12 @@
       "МОЁ ТВ 1.18.apk",
       7795995,
       1796234722676
+    ],
+    [
+      "1E41Q5YrvomsDQkqIHm7PVetk3va7JtqL",
+      "ByeByeDPI+_base.apk",
+      6213726,
+      1796896579924
     ],
     [
       "1F7Tuv7Lgew5lySKCTr59D1w22O2my9nK",
@@ -116,6 +122,12 @@
       "RUTUBE 31.16.0.TV-rustore.apk",
       25165178,
       1791488965726
+    ],
+    [
+      "1lUa7kgm5Z82NtmHfz9c447ZynkxhTi3G",
+      "Just+ Player 2.17.1.apk",
+      40177740,
+      1796896579842
     ],
     [
       "1nVpedou8jGg6HTY1XUJRl-Bo1fnyZcLh",
@@ -190,6 +202,6 @@
       1794335363992
     ]
   ],
-  "catalogSha256": "ec5b04b4e7ab0ef09cb8f2f0f810600fcd75ac6b275b1c5bfdceffbf45dda0b0",
-  "verifiedAt": "2026-12-09T16:59:12.475030+00:00"
+  "catalogSha256": "98821e08bc79db8150e2eb73d4386bca8aea73a804356e29fcf9eaa7f0f9b723",
+  "verifiedAt": "2026-12-10T09:59:48.532132+00:00"
 }

@@ -1,5 +1,13 @@
 # EZCH Launcher AI 0.49.1 / Update 1.8.2
 
+## Установка EZCH Update через Downloader
+
+Откройте **Downloader by AFTVnews** на Android TV или Google TV, введите код **`6368157`** и нажмите **Go**. После загрузки подтвердите установку в Android.
+
+Код открывает APK **EZCH Update 1.9.5 для Android TV** (`com.example.ezchupdate.tvtest`). Ссылка привязана к этому выпуску.
+
+[Код AFTVnews](https://aftv.news/6368157) · [Релиз EZCH Update 1.9.5](https://github.com/aidar4ik93/EZCH-Update/releases/tag/v1.9.5)
+
 <!-- ezch-launcher-current -->
 ## Актуальный лаунчер и голос Евы
 

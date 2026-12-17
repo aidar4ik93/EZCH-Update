@@ -1,7 +1,7 @@
 {
   "format": 1,
   "folderId": "1lC9hjcz7phWG-fQADjO54aH9Wg2RPrrB",
-  "fingerprint": "580d0f8ce4d4e26145b89c2de087660732e2f4b75b7779969a33c0fe3fe87575",
+  "fingerprint": "8bc14203693b226d893847c026f51e86269d843387da21cb965e53d9d8b0ad33",
   "files": [
     [
       "101b4a2_IVTHV5v-4xVKdkdC3Cwar6MkT",
@@ -178,6 +178,12 @@
       1793584629605
     ],
     [
+      "1xdWZdXuFZZQFf-tI1yJoN3A3nVB0-nYs",
+      "HELIOS.apk",
+      2203375,
+      1797539467164
+    ],
+    [
       "1ybk4jBpjxCiouVm47rLsGFsAcA2IVhxb",
       "Клавиатура Leanback 4.3.30.apk",
       1885619,
@@ -202,6 +208,6 @@
       1794335363992
     ]
   ],
-  "catalogSha256": "1fe5ca82a11aaaba5827df59d607f113b6b6bcdd1974d9538d8511002cca5560",
-  "verifiedAt": "2026-12-17T10:02:58.880121+00:00"
+  "catalogSha256": "28b94f18c0b7f1b903727981a543c75c899ce6ec572e3bcab4246e215b70d883",
+  "verifiedAt": "2026-12-17T20:34:57.895147+00:00"
 }

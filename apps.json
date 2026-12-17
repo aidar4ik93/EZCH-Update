@@ -138,6 +138,19 @@
       "iconSha256": "caf6fa984cf19e87bf1fcd55c1b72cda63e1eb577cb7dbed76a1419f5cad2f41"
     },
     {
+      "name": "HELIOS",
+      "packageName": "com.tvoptimizer",
+      "versionCode": 9,
+      "versionName": "0.2.7",
+      "signerSha256": "507b7800bbd0b20cac65b2f8b0ddc9b029741c59dfbb3f8fdfbffb8999abc076",
+      "apkUrl": "https://drive.usercontent.google.com/download?id=1xdWZdXuFZZQFf-tI1yJoN3A3nVB0-nYs&export=download&confirm=t",
+      "apkPath": "/HELIOS.apk",
+      "sha256": "031122d2528b22890bcf074f23df48ff79ba6481d1409eda3646dd455bdbb028",
+      "sizeBytes": 2203375,
+      "iconUrl": "https://raw.githubusercontent.com/aidar4ik93/EZCH-Update/main/catalog-icons/031122d2528b22890bcf074f23df48ff79ba6481d1409eda3646dd455bdbb028.png",
+      "iconSha256": "3794e98965d21313f733d9a5c293b5678133c40622121ff847a2b69175f30b9f"
+    },
+    {
       "name": "IPTV Pro",
       "packageName": "ru.iptvremote.android.iptv.pro",
       "versionCode": 1106,

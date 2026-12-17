@@ -1,7 +1,7 @@
 {
   "format": 1,
   "folderId": "1lC9hjcz7phWG-fQADjO54aH9Wg2RPrrB",
-  "fingerprint": "8bc14203693b226d893847c026f51e86269d843387da21cb965e53d9d8b0ad33",
+  "fingerprint": "14d5804e10789e90189fba776d45142525e19fc996a0db39c10013569e336ee5",
   "files": [
     [
       "101b4a2_IVTHV5v-4xVKdkdC3Cwar6MkT",
@@ -26,12 +26,6 @@
       "Televizo 1.9.9.44-d.apk",
       31744753,
       1793583150743
-    ],
-    [
-      "14fFCYSMeLHIgpJimUd7YYzABU2PCByej",
-      "Цифровое ТВ 5.2.1.apk",
-      58283455,
-      1796232581306
     ],
     [
       "17d9GiaaBW7tIFBlMCraypee3XFvFVPUE",
@@ -136,12 +130,6 @@
       1793339410504
     ],
     [
-      "1o0QfWYcqyd8uXrZMjwL_CRsAw9TycXik",
-      "Эфир ТВ+ 5.2.0.apk",
-      58304446,
-      1796232581623
-    ],
-    [
       "1pKN4yJ14LucE-D8jdn2f4atBCE_Zgmv3",
       "VK Видео 2.116.apk",
       64002523,
@@ -208,6 +196,6 @@
       1794335363992
     ]
   ],
-  "catalogSha256": "28b94f18c0b7f1b903727981a543c75c899ce6ec572e3bcab4246e215b70d883",
-  "verifiedAt": "2026-12-17T20:34:57.895147+00:00"
+  "catalogSha256": "9d56cfa2fcca009613ca4aa7b6b86064ca48fc8ca3691b1264856ccddab6dc9c",
+  "verifiedAt": "2026-12-17T20:41:45.232336+00:00"
 }

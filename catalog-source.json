@@ -1,7 +1,7 @@
 {
   "format": 1,
   "folderId": "1lC9hjcz7phWG-fQADjO54aH9Wg2RPrrB",
-  "fingerprint": "14d5804e10789e90189fba776d45142525e19fc996a0db39c10013569e336ee5",
+  "fingerprint": "89f2159c0c64e2e55e58dbdaeb75d13c011df749660ea678da3b21f08ca9234d",
   "files": [
     [
       "101b4a2_IVTHV5v-4xVKdkdC3Cwar6MkT",
@@ -14,6 +14,12 @@
       "TVOptimizerPro-1.2.0-release.apk",
       19527241,
       1796305216585
+    ],
+    [
+      "11ozFZKbBp0vjhaCkTGnKPkilsCDGthDN",
+      "EZCH_Update_1.9.5_Legacy.apk",
+      2399824,
+      1798669833218
     ],
     [
       "12jHYH-BZSxumDAq7Rv4wMfgBEMF7_OuI",
@@ -58,16 +64,34 @@
       1796896791745
     ],
     [
+      "1I6O-ZW0V1JdSJM3j0bOqFXfGQgw_oQz2",
+      "EZCH_Update_1.9.5.apk",
+      2399824,
+      1798669823115
+    ],
+    [
       "1LQubEaIAnsxqC_AQQghhkvUIOCy6oCBb",
       "SerialTrend 0.0.5a.apk",
       3494768,
       1791488965920
     ],
     [
+      "1MeH7hYrFIy55ZbcYO-bqK0UdP9wawxIl",
+      "EZCH_Scene_0.57.11_ARM.apk",
+      82029074,
+      1798669880277
+    ],
+    [
       "1MlZxRbHIgDaFsV18bWnMq5bkjs-N6hDA",
       "ByeByeDPI-v1.8.2-armeabi-v7a-release.apk",
       2748792,
       1791488964542
+    ],
+    [
+      "1QhoNwOd7pYk7TYDmlitxrE_xNBlWib5C",
+      "EZCH_Voice_Baya_1.0.2_ARM.apk",
+      16386671,
+      1798669888677
     ],
     [
       "1Tbjy3hfVqJXdOtPffnbWOvXPdFe0nrrA",
@@ -148,6 +172,12 @@
       1791488967660
     ],
     [
+      "1uqUb8fNnYw92tGnmFJ7ZqsoMvQv1OlIX",
+      "EZCH_Classic_0.57.11_ARM.apk",
+      82020882,
+      1798669857796
+    ],
+    [
       "1v707tfgsI5yZvIMn3udNjj0TNZ9WzE_7",
       "EZCH_Launcher_0.56.0-Classic_claude.apk",
       234773744,
@@ -197,5 +227,5 @@
     ]
   ],
   "catalogSha256": "9d56cfa2fcca009613ca4aa7b6b86064ca48fc8ca3691b1264856ccddab6dc9c",
-  "verifiedAt": "2026-12-30T10:56:40.564789+00:00"
+  "verifiedAt": "2026-12-30T22:35:29.282441+00:00"
 }

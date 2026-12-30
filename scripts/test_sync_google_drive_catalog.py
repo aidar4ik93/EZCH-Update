@@ -101,6 +101,20 @@ class SyncIsolationTests(unittest.TestCase):
             self.assertEqual({a["apkUrl"] for a in second}, {drive.download_url(new.id), drive.download_url(legacy.id)})
             self.assertEqual(json.loads(state.read_text())["policy"], "drive-only")
 
+    def test_drive_only_keeps_matching_scene_and_classic_and_drops_deleted_variant(self):
+        def candidate(style, code, signer, digest):
+            return dict(name="EZCH Launcher", packageName="com.example.homeezch.usb", versionCode=code,
+                        versionName=f"0.57.11-{style}", signerSha256=signer, sha256=digest, sizeBytes=123,
+                        apkPath=f"/{style}.apk", apkUrl=drive.download_url(f"{style}123456789"))
+        scene = candidate("Scene", 11, "b"*64, "a"*64)
+        classic = candidate("Classic",11,"b"*64,"c"*64)
+        both = drive.select_drive_launcher_variants([classic,scene], classic)
+        self.assertEqual(both["apkUrl"], scene["apkUrl"])
+        self.assertEqual(both["alternateLauncher"]["apkUrl"], classic["apkUrl"])
+        self.assertNotIn("alternateLauncher", drive.select_drive_launcher_variants([scene],scene))
+        self.assertNotIn("alternateLauncher", drive.select_drive_launcher_variants([scene,dict(classic,signerSha256="d"*64)],scene))
+        self.assertNotIn("alternateLauncher", drive.select_drive_launcher_variants([scene,dict(classic,versionCode=10)],scene))
+
     def test_drive_only_rejects_conflicting_preservation_mode(self):
         with self.assertRaises(drive.SyncError):
             drive.sync(None, None, None, None, True, drive_only=True)

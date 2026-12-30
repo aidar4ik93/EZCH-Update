@@ -235,11 +235,28 @@ def sync(api, cache, output, sdk, keep_project_releases=True, source_state=None,
         return _sync(api, cache, output, sdk, keep_project_releases, IconBatch(output, staging), source_state, drive_only=drive_only)
 
 
+def select_drive_launcher_variants(candidates, default):
+    """Keep the existing Scene/Classic selector for matching verified Drive releases."""
+    latest = default["versionCode"]
+    scenes = sorted((a for a in candidates if a["versionCode"] == latest and
+                     a["versionName"].casefold().endswith("-scene")), key=lambda a: a["apkUrl"])
+    classics = sorted((a for a in candidates if a["versionCode"] == latest and
+                       a["versionName"].casefold().endswith("-classic")), key=lambda a: a["apkUrl"])
+    for scene in scenes:
+        for classic in classics:
+            if (scene["versionName"].rsplit("-", 1)[0] == classic["versionName"].rsplit("-", 1)[0] and
+                    scene["signerSha256"] == classic["signerSha256"] and scene["sha256"] != classic["sha256"]):
+                return {**scene, "alternateLauncher": {key: classic[key] for key in
+                        ("versionName", "apkUrl", "apkPath", "sha256", "sizeBytes")}}
+    return default
+
+
 def _sync(api, cache, output, sdk, keep_project_releases, batch, source_state=None, *, drive_only=False):
     cache = Path(cache); cache.mkdir(parents=True, exist_ok=True)
     items = api.list_files()
     inspector = common.SdkInspector(api, cache, *common.sdk_tools(sdk))
     apps, packages = [], {}
+    launchers = []
     with ThreadPoolExecutor(max_workers=4) as pool:
         futures = [pool.submit(api.download, item, cache) for item in items]
         try:
@@ -265,6 +282,8 @@ def _sync(api, cache, output, sdk, keep_project_releases, batch, source_state=No
                     app = {**metadata, "apkUrl": download_url(item.id), "apkPath": "/" + item.name,
                         "sha256": sha, "sizeBytes": item.size}
                     batch.attach(app, path, inspector.aapt2)
+                    if drive_only and app["packageName"] == "com.example.homeezch.usb":
+                        launchers.append(app)
                     previous = packages.get(app["packageName"])
                     if previous is None or (-app["versionCode"], app["apkUrl"]) < (-previous["versionCode"], previous["apkUrl"]):
                         packages[app["packageName"]] = app
@@ -280,6 +299,8 @@ def _sync(api, cache, output, sdk, keep_project_releases, batch, source_state=No
         raise SyncError("Google Drive folder changed during verification; catalog preserved")
     if not packages:
         raise SyncError("No verified APKs found; existing catalog preserved")
+    if drive_only and launchers:
+        packages["com.example.homeezch.usb"] = select_drive_launcher_variants(launchers, packages["com.example.homeezch.usb"])
     apps = sorted(packages.values(), key=lambda app: (app["name"].casefold(), app["packageName"]))
     if keep_project_releases:
         apps = common.preserve_project_releases(apps, output)
@@ -290,7 +311,8 @@ def _sync(api, cache, output, sdk, keep_project_releases, batch, source_state=No
         apps = active_project_catalog(apps)
     if drive_only:
         allowed_urls = {download_url(item.id) for item in items}
-        if any(app["apkUrl"] not in allowed_urls for app in apps):
+        if any(app["apkUrl"] not in allowed_urls or
+               (app.get("alternateLauncher") and app["alternateLauncher"]["apkUrl"] not in allowed_urls) for app in apps):
             raise SyncError("Catalog contains an APK outside the verified Drive folder")
     for app in apps:
         if app["sha256"] not in batch.attempted:

@@ -29,6 +29,13 @@ class SourceCheckTests(unittest.TestCase):
         drive.write_source_state(self.items,self.catalog,self.state,drive_only=True)
         self.assertTrue(check.needs_sync(self.items,self.catalog,self.state,drive_only=True))
 
+    def test_drive_only_rejects_alternate_launcher_outside_folder(self):
+        app={'packageName':'com.example.homeezch.usb','apkUrl':drive.download_url(self.items[0].id),
+             'alternateLauncher':{'apkUrl':'https://github.com/other/releases/download/v1/Classic.apk'}}
+        self.catalog.write_text(json.dumps({'apps':[app]}))
+        drive.write_source_state(self.items,self.catalog,self.state,drive_only=True)
+        self.assertTrue(check.needs_sync(self.items,self.catalog,self.state,drive_only=True))
+
     def test_add_remove_rename_replace_and_same_size_updates_require_verification(self):
         variants=[[],self.items+[drive.DriveFile('newabcdefgh','Other.apk',7,9)],
                   [drive.DriveFile('abcdefghijk','Renamed.apk',123,456)],

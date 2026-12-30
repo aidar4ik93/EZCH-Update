@@ -31,7 +31,8 @@ def needs_sync(items, catalog, state, folder_id=drive.FOLDER_ID, *, drive_only=F
             return True
         allowed_urls = {drive.download_url(item.id) for item in items} if drive_only else None
         for app in apps:
-            if drive_only and app.get("apkUrl") not in allowed_urls:
+            if drive_only and (app.get("apkUrl") not in allowed_urls or
+                    (app.get("alternateLauncher") and app["alternateLauncher"].get("apkUrl") not in allowed_urls)):
                 return True
             if bool(app.get("iconUrl")) != bool(app.get("iconSha256")):
                 return True

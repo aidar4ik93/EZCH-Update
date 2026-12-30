@@ -56,10 +56,11 @@ class PublicDriveTests(unittest.TestCase):
         self.assertEqual(drive.active_project_catalog([legacy, tv]), [legacy, tv])
 
 class SyncIsolationTests(unittest.TestCase):
-    def run_sync(self, root, errors=None, download_error=False, changed=False, source_state=None):
+    def run_sync(self, root, errors=None, download_error=False, changed=False, source_state=None, drive_only=False, items=None, metadata_override=None):
         errors = errors or {}
-        items = [drive.DriveFile("good12345678", "Good.apk", 4, 1),
-                 drive.DriveFile("bad123456789", "Bad.apk", 4, 1)]
+        if items is None:
+            items = [drive.DriveFile("good12345678", "Good.apk", 4, 1),
+                     drive.DriveFile("bad123456789", "Bad.apk", 4, 1)]
         class Api:
             calls = 0
             def list_files(self):
@@ -74,11 +75,35 @@ class SyncIsolationTests(unittest.TestCase):
         def metadata(path):
             if path.name in errors:
                 raise drive.SyncError(errors[path.name])
+            if metadata_override is not None:
+                return metadata_override(path)
             return dict(name=path.stem, packageName="example." + path.stem.lower(),
                         versionCode=1, versionName="1", signerSha256="b" * 64)
         with patch.object(drive.common, "sdk_tools", return_value=("a", "b", "c")), \
              patch.object(drive.common.SdkInspector, "_metadata", side_effect=metadata):
-            return drive.sync(Api(), root / "cache", root / "apps.json", None, False, source_state)
+            return drive.sync(Api(), root / "cache", root / "apps.json", None, False, source_state, drive_only=drive_only)
+
+    def test_drive_only_add_remove_and_retain_distinct_updater_ids(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp); output = root / "apps.json"; state = root / "source.json"
+            output.write_text(json.dumps({"apps": [{"packageName":"com.example.homeezch.baya", "apkUrl":"https://github.com/aidar4ik93/EZCH-Update/releases/download/v1/Baya.apk"}]}))
+            old = drive.DriveFile("old123456789", "Old.apk", 4, 1)
+            new = drive.DriveFile("new123456789", "New.apk", 4, 2)
+            legacy = drive.DriveFile("legacy1234567", "Legacy.apk", 4, 1)
+            tv = drive.DriveFile("tv1234567890", "TV.apk", 4, 1)
+            def metadata(path):
+                packages = {"Old": "example.old", "New": "example.new", "Legacy":"com.example.ezchupdate", "TV":"com.example.ezchupdate.tvtest"}
+                return dict(name=path.stem, packageName=packages[path.stem], versionCode=1, versionName="1", signerSha256="b" * 64)
+            first = self.run_sync(root, source_state=state, drive_only=True, items=[old, legacy, tv], metadata_override=metadata)
+            self.assertEqual({a["packageName"] for a in first}, {"example.old", "com.example.ezchupdate", "com.example.ezchupdate.tvtest"})
+            second = self.run_sync(root, source_state=state, drive_only=True, items=[new, legacy], metadata_override=metadata)
+            self.assertEqual({a["packageName"] for a in second}, {"example.new", "com.example.ezchupdate"})
+            self.assertEqual({a["apkUrl"] for a in second}, {drive.download_url(new.id), drive.download_url(legacy.id)})
+            self.assertEqual(json.loads(state.read_text())["policy"], "drive-only")
+
+    def test_drive_only_rejects_conflicting_preservation_mode(self):
+        with self.assertRaises(drive.SyncError):
+            drive.sync(None, None, None, None, True, drive_only=True)
 
     def test_verified_source_snapshot_is_only_written_after_complete_success(self):
         for options in [dict(download_error=True),dict(changed=True)]:

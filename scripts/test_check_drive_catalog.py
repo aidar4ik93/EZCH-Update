@@ -20,6 +20,15 @@ class SourceCheckTests(unittest.TestCase):
     def test_unchanged_source_skips_all_apk_downloads(self):
         self.assertFalse(check.needs_sync(self.items,self.catalog,self.state))
 
+    def test_drive_only_migrates_existing_snapshot_without_folder_changes(self):
+        self.assertTrue(check.needs_sync(self.items,self.catalog,self.state,drive_only=True))
+        self.catalog.write_text(json.dumps({'apps':[{'packageName':'example.app','apkUrl':drive.download_url(self.items[0].id)}]}))
+        drive.write_source_state(self.items,self.catalog,self.state,drive_only=True)
+        self.assertFalse(check.needs_sync(self.items,self.catalog,self.state,drive_only=True))
+        self.catalog.write_text(json.dumps({'apps':[{'packageName':'example.app','apkUrl':'https://github.com/other/releases/download/v1/App.apk'}]}))
+        drive.write_source_state(self.items,self.catalog,self.state,drive_only=True)
+        self.assertTrue(check.needs_sync(self.items,self.catalog,self.state,drive_only=True))
+
     def test_add_remove_rename_replace_and_same_size_updates_require_verification(self):
         variants=[[],self.items+[drive.DriveFile('newabcdefgh','Other.apk',7,9)],
                   [drive.DriveFile('abcdefghijk','Renamed.apk',123,456)],

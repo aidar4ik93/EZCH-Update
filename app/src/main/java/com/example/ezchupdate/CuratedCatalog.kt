@@ -2,7 +2,7 @@ package com.example.ezchupdate
 
 import com.example.ezchupdate.data.RemoteApp
 
-/** Product navigation is independent of Drive filenames. Missing APKs stay honest, visible cards. */
+/** Product navigation decorates verified catalog entries without manufacturing missing cards. */
 internal object CuratedCatalog {
     data class Entry(val packageName: String, val name: String, val section: String)
     val entries = listOf(
@@ -36,14 +36,13 @@ internal object CuratedCatalog {
         else -> null
     }
     fun decorate(apps: List<RemoteApp>, ownPackage: String): List<RemoteApp> {
-        val primary = entries.map { entry ->
+        val byPackage = apps.associateBy { it.packageName }
+        val primary = entries.mapNotNull { entry ->
             val packageName = if (entry.packageName == "com.example.ezchupdate.tvtest" && ownPackage == "com.example.ezchupdate") ownPackage else entry.packageName
-            apps.firstOrNull { it.packageName == packageName }?.copy(name = entry.name)
-                ?: RemoteApp(entry.name, packageName, 0, "Нет проверенного APK", "", "", installable = false)
+            byPackage[packageName]?.copy(name = entry.name)
         }
         val identities = primary.map { it.packageName }.toSet()
-        return primary + apps.filter { it.packageName !in identities &&
-            it.packageName !in setOf("com.example.ezchupdate", "com.example.ezchupdate.tvtest") }
+        return primary + apps.filter { it.packageName !in identities }
     }
     fun section(packageName: String): String = entries.firstOrNull { it.packageName == packageName }?.section
         ?: if (packageName == "com.example.ezchupdate") "Инструменты" else "Приложения"

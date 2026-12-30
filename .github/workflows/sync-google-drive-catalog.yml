@@ -41,7 +41,7 @@ jobs:
         run: |
           args=()
           if [ "$FORCE" = true ]; then args+=(--force); fi
-          python3 scripts/check-drive-catalog.py "${args[@]}"
+          python3 scripts/check-drive-catalog.py --drive-only "${args[@]}"
 
   sync:
     needs: check
@@ -81,7 +81,7 @@ jobs:
           test -f "$ANDROID_HOME/build-tools/36.0.0/lib/apksigner.jar"
       - name: Synchronize and verify the complete public folder
         run: |
-          python3 scripts/sync-google-drive-catalog.py --sdk "$ANDROID_HOME" --keep-project-releases --source-state catalog-source.json
+          python3 scripts/sync-google-drive-catalog.py --sdk "$ANDROID_HOME" --drive-only --source-state catalog-source.json
           cp apps.json app/src/main/assets/apps.json
           cp apps.json launcher/app/src/main/assets/apps.json
       - name: Validate generated catalog

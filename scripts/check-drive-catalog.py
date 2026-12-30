@@ -14,11 +14,13 @@ sys.modules[spec.name] = drive
 spec.loader.exec_module(drive)
 
 
-def needs_sync(items, catalog, state, folder_id=drive.FOLDER_ID):
+def needs_sync(items, catalog, state, folder_id=drive.FOLDER_ID, *, drive_only=False):
     try:
         previous = json.loads(Path(state).read_text(encoding="utf-8"))
         current = Path(catalog).read_bytes()
         if previous.get("format") != 1 or previous.get("folderId") != folder_id:
+            return True
+        if drive_only and previous.get("policy") != "drive-only":
             return True
         if previous.get("fingerprint") != drive.listing_fingerprint(items):
             return True
@@ -27,7 +29,10 @@ def needs_sync(items, catalog, state, folder_id=drive.FOLDER_ID):
         apps = json.loads(current)["apps"]
         if not apps or len({app["packageName"] for app in apps}) != len(apps):
             return True
+        allowed_urls = {drive.download_url(item.id) for item in items} if drive_only else None
         for app in apps:
+            if drive_only and app.get("apkUrl") not in allowed_urls:
+                return True
             if bool(app.get("iconUrl")) != bool(app.get("iconSha256")):
                 return True
             if app.get("iconUrl"):
@@ -45,10 +50,11 @@ def main():
     parser.add_argument("--state", type=Path, default=Path("catalog-source.json"))
     parser.add_argument("--folder-id", default=drive.FOLDER_ID)
     parser.add_argument("--force", action="store_true")
+    parser.add_argument("--drive-only", action="store_true")
     args = parser.parse_args()
     # A partial/private folder fails the job; it can never turn into an empty catalog.
     items = drive.PublicDrive(args.folder_id).list_files()
-    changed = args.force or needs_sync(items, args.catalog, args.state, args.folder_id)
+    changed = args.force or needs_sync(items, args.catalog, args.state, args.folder_id, drive_only=args.drive_only)
     fingerprint = drive.listing_fingerprint(items)
     output = f"changed={str(changed).lower()}\nfingerprint={fingerprint}\n"
     if os.environ.get("GITHUB_OUTPUT"):

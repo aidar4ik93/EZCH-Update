@@ -208,9 +208,10 @@ def listing_fingerprint(items):
     return hashlib.sha256(json.dumps(rows, ensure_ascii=False, separators=(",", ":")).encode("utf-8")).hexdigest()
 
 
-def write_source_state(items, output, destination, folder_id=FOLDER_ID):
+def write_source_state(items, output, destination, folder_id=FOLDER_ID, drive_only=False):
     """Record only the listing that was verified, never a later folder observation."""
     value = dict(format=1, folderId=folder_id, fingerprint=listing_fingerprint(items),
+                 policy="drive-only" if drive_only else "project-releases",
                  files=[[x.id, x.name, x.size, x.modified] for x in sorted(items, key=lambda x: x.id)],
                  catalogSha256=hashlib.sha256(Path(output).read_bytes()).hexdigest(),
                  verifiedAt=datetime.now(timezone.utc).isoformat())
@@ -226,13 +227,15 @@ def write_source_state(items, output, destination, folder_id=FOLDER_ID):
         Path(temporary).unlink(missing_ok=True)
 
 
-def sync(api, cache, output, sdk, keep_project_releases=True, source_state=None):
+def sync(api, cache, output, sdk, keep_project_releases=True, source_state=None, *, drive_only=False):
+    if drive_only and keep_project_releases:
+        raise SyncError("Drive-only mode cannot preserve APKs outside the folder")
     Path(cache).mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(prefix="icons-", dir=cache) as staging:
-        return _sync(api, cache, output, sdk, keep_project_releases, IconBatch(output, staging), source_state)
+        return _sync(api, cache, output, sdk, keep_project_releases, IconBatch(output, staging), source_state, drive_only=drive_only)
 
 
-def _sync(api, cache, output, sdk, keep_project_releases, batch, source_state=None):
+def _sync(api, cache, output, sdk, keep_project_releases, batch, source_state=None, *, drive_only=False):
     cache = Path(cache); cache.mkdir(parents=True, exist_ok=True)
     items = api.list_files()
     inspector = common.SdkInspector(api, cache, *common.sdk_tools(sdk))
@@ -283,8 +286,12 @@ def _sync(api, cache, output, sdk, keep_project_releases, batch, source_state=No
     # Once the TV edition is published, the old companion must not reappear
     # merely because an archived APK remains in the source folder.
     # Preservation already resolves legacy/project versions and signer continuity.
-    if not keep_project_releases:
+    if not keep_project_releases and not drive_only:
         apps = active_project_catalog(apps)
+    if drive_only:
+        allowed_urls = {download_url(item.id) for item in items}
+        if any(app["apkUrl"] not in allowed_urls for app in apps):
+            raise SyncError("Catalog contains an APK outside the verified Drive folder")
     for app in apps:
         if app["sha256"] not in batch.attempted:
             batch.retained(app, inspector)
@@ -294,7 +301,7 @@ def _sync(api, cache, output, sdk, keep_project_releases, batch, source_state=No
             app.pop("iconUrl", None); app.pop("iconSha256", None)
     changed = batch.publish(apps, output)
     if source_state:
-        write_source_state(items, output, source_state, getattr(api, "folder_id", FOLDER_ID))
+        write_source_state(items, output, source_state, getattr(api, "folder_id", FOLDER_ID), drive_only=drive_only)
     print(f"Google Drive catalog {'updated' if changed else 'unchanged'}: {len(apps)} entries from {len(items)} APKs")
     return apps
 
@@ -304,11 +311,13 @@ def main():
     parser.add_argument("--output", type=Path, default=Path("apps.json"))
     parser.add_argument("--cache-dir", type=Path, default=Path(".local/google-drive-apks"))
     parser.add_argument("--sdk")
-    parser.add_argument("--keep-project-releases", action="store_true")
+    policy = parser.add_mutually_exclusive_group()
+    policy.add_argument("--keep-project-releases", action="store_true")
+    policy.add_argument("--drive-only", action="store_true", help="Only verified APKs currently in the source folder")
     parser.add_argument("--source-state", type=Path)
     args = parser.parse_args()
     try:
-        sync(PublicDrive(args.folder_id), args.cache_dir, args.output, args.sdk, args.keep_project_releases, args.source_state)
+        sync(PublicDrive(args.folder_id), args.cache_dir, args.output, args.sdk, args.keep_project_releases, args.source_state, drive_only=args.drive_only)
     except (SyncError, OSError, ValueError) as error:
         print("Google Drive synchronization failed: " + str(error), file=sys.stderr)
         return 1
